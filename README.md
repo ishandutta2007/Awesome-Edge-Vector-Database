@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Vectorize](https://cloudflare.com)**  
-
-  Globally distributed vector database integrated directly with Cloudflare Workers and Workers AI for low-latency semantic search, recommendations, and edge RAG across 300+ cities.
-
-
-
-- **[Pinecone](https://pinecone.io)**  
-
-  Fully managed, serverless cloud vector database engineered for high-scale production AI search with separation of storage and compute, metadata filtering, and hybrid sparse-dense indexes.
-
-
-
-- **[Qdrant Cloud](https://qdrant.tech)**  
-
-  Managed cloud deployment of the Rust-powered Qdrant vector search engine featuring distributed clustering, payload filtering, binary/scalar quantization, and hybrid search.
-
-
-
-- **[Weaviate Cloud (WCD)](https://weaviate.io)**  
-
-  Managed AI-native vector database service offering hybrid BM25 + vector search, multi-tenancy, generative search modules, and automated HNSW index tuning.
-
-
-
-- **[Zilliz Cloud (Managed Milvus)](https://zilliz.com)**  
-
-  Fully managed cloud-native vector database built by the creators of Milvus delivering billion-scale GPU/CPU vector indexing, tiered storage, and enterprise RBAC.
-
-
-
-- **[Chroma Cloud](https://trychroma.com)**  
-
-  Managed serverless version of the developer-favorite open-source AI-native embedding database designed for rapid RAG prototyping and multi-tenant applications.
-
-
-
-- **[Turbopuffer](https://turbopuffer.com)**  
-
-  Fast, serverless vector and full-text search engine built from the ground up on cloud object storage (S3) for ultra-low-cost, high-scale multi-tenant workloads.
-
-
-
-- **[LanceDB Cloud](https://lancedb.com)**  
-
-  Serverless multimodal lakehouse and vector database built on the open-source Lance columnar format providing low-latency ANN search directly over object storage.
-
-
-
-- **[Neon & Supabase (Managed pgvector)](https://supabase.com)**  
-
-  Serverless and developer-first cloud PostgreSQL platforms combining ACID relational data with `pgvector` HNSW/IVFFlat vector indexing and hybrid SQL + semantic queries.
-
-
-
-- **[Upstash Vector](https://upstash.com)**  
-
-  Serverless, HTTP-based vector database designed specifically for edge runtimes (Cloudflare Workers, Vercel Edge, Deno) with DiskANN indexing and pay-per-request pricing.
+| Platform | Description | Starting Paid Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Vectorize](https://cloudflare.com)** | Globally distributed vector database integrated directly with Cloudflare Workers and Workers AI for low-latency semantic search, recommendations, and edge RAG across 300+ cities. | **$5/month** (Workers Paid plan; includes 50M queried & 10M stored dimensions/mo) | **Free Forever (Workers Free):** 30M queried vector dimensions/mo, 5M stored dimensions, 100 indexes. |
+| **[Pinecone](https://pinecone.io)** | Fully managed, serverless cloud vector database engineered for high-scale production AI search with separation of storage and compute, metadata filtering, and hybrid sparse-dense indexes. | **$50/month** minimum (Standard Plan; then $0.33/GB storage, $4/1M writes, $16/1M reads) | **Free Forever (Starter):** 2 GB storage (~300K 1536-dim vectors), 2M write units/mo, 1M read units/mo, 5 indexes. |
+| **[Qdrant Cloud](https://qdrant.tech)** | Managed cloud deployment of the Rust-powered Qdrant vector search engine featuring distributed clustering, payload filtering, binary/scalar quantization, and hybrid search. | **~$0.014/hr (~$10/month)** for smallest paid cluster (resource-based on CPU/RAM/disk) | **Free Forever (Free Tier):** 1 GB RAM, 0.5 vCPU, 4 GB disk (~1M 768-dim vectors); suspends after 1 week of inactivity. |
+| **[Weaviate Cloud (WCD)](https://weaviate.io)** | Managed AI-native vector database service offering hybrid BM25 + vector search, multi-tenancy, generative search modules, and automated HNSW index tuning. | **$45/month** minimum (Flex Plan; scales by vector dimensions & storage) | **Free Forever (Sandbox):** 1 database, 100,000 objects, 1 GB RAM, 10 GB disk, 1 collection (up to 3 tenants). |
+| **[Zilliz Cloud (Managed Milvus)](https://zilliz.com)** | Fully managed cloud-native vector database built by the creators of Milvus delivering billion-scale GPU/CPU vector indexing, tiered storage, and enterprise RBAC. | **~$4/1M vCUs** (Serverless) or **$126/month** (Dedicated Standard starting tier) | **Free Forever (Free Tier):** 5 GB storage, 2.5M vCUs/mo, up to 5 collections. |
+| **[Chroma Cloud](https://trychroma.com)** | Managed serverless version of the developer-favorite open-source AI-native embedding database designed for rapid RAG prototyping and multi-tenant applications. | **Pay-as-you-go** after starter credits (billed per write, read, and GB stored) | **Free Starter Credits:** $0/mo base with **$5 in free credits** upon signup (up to 5M records/collection). |
+| **[Turbopuffer](https://turbopuffer.com)** | Fast, serverless vector and full-text search engine built from the ground up on cloud object storage (S3) for ultra-low-cost, high-scale multi-tenant workloads. | **$16/month** minimum (Launch Plan; metered on logical bytes stored, writes, & queries) | **No Free Tier:** Requires Launch Plan ($16/month minimum). |
+| **[LanceDB Cloud](https://lancedb.com)** | Serverless multimodal lakehouse and vector database built on the open-source Lance columnar format providing low-latency ANN search directly over object storage. | **~$16–$50/month** (legacy usage-based tiers; current cloud/BYOC is custom-scoped) | **Free Trial / OSS:** Previously $100 free trial credits; **LanceDB OSS** is free forever with no limits. |
+| **[Neon & Supabase (Managed pgvector)](https://supabase.com)** | Serverless and developer-first cloud PostgreSQL platforms combining ACID relational data with `pgvector` HNSW/IVFFlat vector indexing and hybrid SQL + semantic queries. | **Supabase Pro:** $25/mo; **Neon Launch:** $0.106/CU-hr + $0.35/GB-mo | **Free Forever:** **Supabase:** 500 MB DB, 2 projects (pauses after 1 wk idle); **Neon:** 1 GB storage, 100 CU-hrs/mo. |
+| **[Upstash Vector](https://upstash.com)** | Serverless, HTTP-based vector database designed specifically for edge runtimes (Cloudflare Workers, Vercel Edge, Deno) with DiskANN indexing and pay-per-request pricing. | **$0.40 per 100K requests** + **$0.25/GB-mo** storage (Pay-As-You-Go) | **Free Forever:** 1 database, 10,000 requests/day, 200M total dimensions (~260K 768-dim vectors), 1 GB storage. |
 
 
 
